@@ -1,5 +1,9 @@
 /example
 
+# Local development notes
+/HANDOFF.md
+/HISTORY.md
+
 # Gradle
 .gradle/
 build/

@@ -36,6 +36,7 @@ public final class SelectiveCreativeInventory {
 
     public SelectiveCreativeInventory(IEventBus modBus) {
         ATTACHMENT_TYPES.register(modBus);
+        modBus.addListener(CreativeCursorPayload::register);
         NeoForge.EVENT_BUS.addListener(SelectiveCreativeInventory::registerCommands);
     }
 
