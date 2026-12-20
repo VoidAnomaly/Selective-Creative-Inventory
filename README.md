@@ -21,7 +21,15 @@ Commands require permission level 2 (the normal game-master/operator level).
 
 If `player` is omitted, the command targets the player running it. Console and command-block use must specify a player.
 
-After enabling access, open the inventory normally (`E` by default). Disabling access while the creative inventory is open returns the player to the normal inventory.
+Disabling access while the creative inventory is open returns the player to the normal inventory.
+
+## Using the creative inventory
+
+After an operator grants access, press `E` to open your survival inventory. With an empty cursor, click the cyan cube tab above it. Creative opens on the left. Your survival inventory, hotbar and 2×2 crafting grid stay usable on the right. You can place items from creative directly into all three.
+
+Click the tab again to hide creative. Opening the recipe book also closes the creative panel. On narrow screens the creative panel scales down to fit. No extra tab mod is required.
+
+To open creative directly as in 1.0.0, turn off **Open survival inventory first** under **Mods → Selective Creative Inventory → Config** or set `survivalInventoryFirst = false` in `config/selective_creative_inventory-client.toml`. Each client stores its own preference. Creative mode always uses its normal inventory.
 
 ## Intended behavior
 

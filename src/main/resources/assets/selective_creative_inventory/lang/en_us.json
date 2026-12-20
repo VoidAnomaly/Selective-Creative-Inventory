@@ -2,5 +2,13 @@
   "commands.selective_creative_inventory.enable.self": "Creative inventory access enabled.",
   "commands.selective_creative_inventory.enable.player": "Enabled creative inventory access for %s.",
   "commands.selective_creative_inventory.disable.self": "Creative inventory access disabled.",
-  "commands.selective_creative_inventory.disable.player": "Disabled creative inventory access for %s."
+  "commands.selective_creative_inventory.disable.player": "Disabled creative inventory access for %s.",
+  "selective_creative_inventory.configuration.title": "Selective Creative Inventory",
+  "selective_creative_inventory.configuration.section.selective.creative.inventory.client.toml": "Client",
+  "selective_creative_inventory.configuration.section.selective.creative.inventory.client.toml.title": "Inventory Settings",
+  "selective_creative_inventory.configuration.survivalInventoryFirst": "Open survival inventory first",
+  "selective_creative_inventory.configuration.survivalInventoryFirst.tooltip": "Keep your crafting grid when you open your inventory. If you have access, the cyan cube tab shows the creative inventory alongside it.",
+  "gui.selective_creative_inventory.creative_inventory": "Show creative inventory",
+  "gui.selective_creative_inventory.close_creative": "Hide creative inventory",
+  "gui.selective_creative_inventory.put_item_down": "Put down the item before toggling the creative inventory."
 }
