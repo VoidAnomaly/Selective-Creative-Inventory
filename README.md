@@ -1,5 +1,7 @@
 # Selective Creative Inventory
 
+By **voidanomaly**.
+
 Selective Creative Inventory gives chosen survival or adventure players access to Minecraft's normal creative inventory without changing their game mode. Hearts, hunger, damage, breaking speed, flight, item consumption, durability, ammo, and XP costs keep their normal game-mode behavior.
 
 The mod must be installed on both the client and server. It targets:
